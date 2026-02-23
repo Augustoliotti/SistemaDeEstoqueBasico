@@ -1,0 +1,20 @@
+# Arquivos de build
+bin/
+obj/
+
+# Arquivos Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Arquivos de log
+*.log
+
+# Arquivos IDE
+.vscode/
+.idea/
+
+# Dependências
+*.lock.json
+*.assets.json
